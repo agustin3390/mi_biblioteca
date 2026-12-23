@@ -54,4 +54,4 @@ Este repositorio contiene el **front-end** (React + Vite). Consume la API del re
 
 ## 👨‍💻 Autor
 
-Desarrollado por **Agustin Gerlero**
+Desarrollado por [agustin3390](https://github.com/agustin3390)
